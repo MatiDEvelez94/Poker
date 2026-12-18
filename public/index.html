@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Póker con Amigos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app"></div>
+<button id="btnChat" class="fab" style="display:none">💬</button>
+<div id="chat" class="hide">
+  <div id="msgs"></div>
+  <div class="row"><input id="chatIn" maxlength="200" placeholder="Escribí..."><button id="chatSend">➤</button></div>
+</div>
+<div id="modal" class="hide"><div class="box">
+  <h3>Jerarquía de manos</h3>
+  <ol>
+    <li>Escalera real</li><li>Escalera de color</li><li>Póker</li><li>Full House</li><li>Color</li>
+    <li>Escalera</li><li>Trío</li><li>Doble par</li><li>Par</li><li>Carta alta</li>
+  </ol>
+  <button id="closeModal">Cerrar</button>
+</div></div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+</body>
+</html>

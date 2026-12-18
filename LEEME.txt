@@ -1,0 +1,6 @@
+POKER CON AMIGOS
+1) Instalá Node.js LTS (https://nodejs.org) si no lo tenés.
+2) En esta carpeta, abrí una terminal y corré:  npm install
+3) Después:  npm start
+4) Abrí http://localhost:3000
+Bots: en la sala, antes de iniciar, el anfitrión usa los botones "+ Bot" / "- Bot".
